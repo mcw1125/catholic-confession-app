@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catholic Confession Companion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Catholic Confession Companion</h1>
+        <nav>
+            <a href="index.html" class="active">Confession</a>
+            <a href="history.html">History</a>
+        </nav>
+    </header>
+
+    <main>
+        <p class="disclaimer">
+            This app is an aid for examination of conscience. It does not replace the Sacrament of Reconciliation.
+        </p>
+
+        <section id="confession-form">
+            <h2>Examination of Conscience</h2>
+            <p>Check the sins you wish to confess. Mortal sins are shown in <span class="mortal-example">red</span>.</p>
+
+            <div id="commandments-list"></div>
+
+            <div class="form-group">
+                <label for="time-since">How long since your last confession?</label>
+                <input type="text" id="time-since" placeholder="e.g., 2 weeks, 3 months" />
+            </div>
+
+            <div class="form-group">
+                <label>Penance (choose one or more):</label>
+                <div class="penance-options">
+                    <label><input type="checkbox" name="penance" value="Our Father"> Our Father</label>
+                    <label><input type="checkbox" name="penance" value="Hail Mary"> Hail Mary</label>
+                    <label><input type="checkbox" name="penance" value="Rosary (one decade)"> Rosary (one decade)</label>
+                    <label><input type="checkbox" name="penance" value="Rosary (full)"> Rosary (full)</label>
+                    <label><input type="checkbox" name="penance" id="random-prayer-cb" value="Random Prayer"> Random Prayer</label>
+                    <label><input type="checkbox" name="penance" id="other-penance-cb" value="Other"> Other:</label>
+                    <input type="text" id="other-penance-text" placeholder="Specify other penance" disabled />
+                </div>
+            </div>
+
+            <button id="save-confession">Save Confession</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
